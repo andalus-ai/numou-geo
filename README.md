@@ -57,6 +57,10 @@ Inventory's existing `BigDecimal` coordinate model is not migrated by this capab
 
 ## Build and verification
 
+Geo inherits the repository-neutral `numou-parent` and imports the `numou-bom` published by the Core repository. The checked-in `.mvn/settings.xml` resolves these artifacts from GitHub Packages. It reads credentials from environment variables and contains no token.
+
+Set `GITHUB_ACTOR` to a GitHub username and `GITHUB_TOKEN` to a token with read access to the `andalus-ai/numu` packages before running Maven. In GitHub Actions, grant the workflow `packages: read` and expose `GITHUB_TOKEN` to the Maven step. Do not commit credentials or use a broad personal token in CI.
+
 The focused Geo reactor can be verified with:
 
 ```sh
