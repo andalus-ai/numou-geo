@@ -76,3 +76,9 @@ mvn -B -ntp -f mobility/pom.xml -pl mobility-kernel -am verify
 
 These are the intended narrow verification commands. This milestone is not considered verified until CI confirms both reactors and their tests.
 # numou
+
+## CI and package publishing
+
+Pull requests and pushes to `main` run the Java 21 Maven reactor verification workflow. The workflow needs `packages: read` access to the Core Maven packages.
+
+The `Publish Maven packages` workflow is manually dispatchable and also runs for published GitHub Releases. It deploys the Geo reactor to this repository's GitHub Packages Maven repository. The workflow uses the built-in `GITHUB_TOKEN`; configure package access for dependent repositories rather than committing credentials.
