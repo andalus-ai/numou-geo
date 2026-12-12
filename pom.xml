@@ -24,6 +24,13 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
+    <distributionManagement>
+        <repository>
+            <id>github</id>
+            <name>numou-geo GitHub Packages</name>
+            <url>https://maven.pkg.github.com/andalus-ai/numou-geo</url>
+        </repository>
+    </distributionManagement>
     <modules>
         <module>geo-domain</module>
     </modules>
