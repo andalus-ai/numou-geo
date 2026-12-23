@@ -26,11 +26,8 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
-          server-id: github
-          server-username: GITHUB_ACTOR
-          server-password: GITHUB_TOKEN
       - name: Verify Maven reactor
         env:
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: mvn -B -ntp -Dstyle.color=never verify
+        run: mvn -s .mvn/settings.xml -B -ntp -Dstyle.color=never verify
