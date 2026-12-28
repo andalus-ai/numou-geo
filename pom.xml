@@ -11,8 +11,8 @@
     </parent>
     <artifactId>numou-geo</artifactId>
     <packaging>pom</packaging>
-    <name>Numou Geo Capability</name>
-    <description>Reusable geographic primitives and, in later milestones, spatial and provider adapters.</description>
+    <name>Numou Geo / Idrisi Java SDK Transition</name>
+    <description>Transitional repository for the Idrisi Java client SDK; retains legacy Geo domain artifacts until consumers migrate.</description>
     <dependencyManagement>
         <dependencies>
             <dependency>
